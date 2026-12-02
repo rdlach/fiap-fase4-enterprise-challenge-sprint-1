@@ -6,7 +6,7 @@ Challenge 2026 - Motiva + FIAP | Pesquisa e proposta da Sprint 1
 
 ## Integrantes
 
-A equipe não possui nome próprio. Sua identificação é feita pelos integrantes e respectivos RMs:
+**Nome da equipe** — debugway
 
 | Integrante | RM |
 | --- | --- |
